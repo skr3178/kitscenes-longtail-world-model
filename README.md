@@ -13,6 +13,9 @@ by perceptual quality (PQ, from the OneAlign rater); ties by ego-motion coherenc
 
 Report: [`report/Lucifer_AI_KITScenes_WorldModeling_report.pdf`](report/Lucifer_AI_KITScenes_WorldModeling_report.pdf).
 
+Submitted files and videos (2,400 clips, trajectories, per-clip choices, method videos): Hugging Face dataset
+[`sangramrout/kitscenes-longtail-lf020`](https://huggingface.co/datasets/sangramrout/kitscenes-longtail-lf020).
+
 ## Method in one paragraph
 
 No model is trained. A rule-based planner predicts the path. The path then drives every camera: the front camera is
