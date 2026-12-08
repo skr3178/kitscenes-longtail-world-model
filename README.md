@@ -4,6 +4,11 @@ Code for the **first-place entry** (team Lucifer AI) in the
 [KITScenes LongTail World Modeling Challenge](https://huggingface.co/spaces/KIT-MRT/KITScenes-LongTail-Challenge),
 held with the World Models in Physical AI workshop at NeurIPS 2026.
 
+[![Method video: Plan the path, then let the path drive every camera](media/method_video.jpg)](https://skr3178.github.io/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_method_video.mp4)
+
+**Method video** (3 min 43 s, narrated): [watch](https://skr3178.github.io/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_method_video.mp4) ·
+[project page](https://skr3178.github.io/blog/2026/12/08/kitscenes-world-modeling-challenge/)
+
 The task: for 400 rare driving scenes, predict the next 5 s on all six cameras, plus the ego path. Entries are ranked
 by perceptual quality (PQ, from the OneAlign rater); ties by ego-motion coherence × multi-maneuver score (EMC × MMS).
 
