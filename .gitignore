@@ -1,0 +1,18 @@
+# Large or licensed material stays out of git
+data/
+models/
+outputs/
+third_party/
+challenge/
+hfjob/inputs/
+hfjob/rate/
+logs/
+*.mp4
+*.zip
+*.parquet
+*.pt
+*.pth
+*.safetensors
+.venv*/
+__pycache__/
+*.pyc

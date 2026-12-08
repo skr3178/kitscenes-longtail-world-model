@@ -1,0 +1,10 @@
+# Local OneAlign (Q-Align) rater, own environment (.venv_rater): it needs the older transformers.
+torch==2.11.0
+torchvision==0.26.0
+transformers==4.36.1
+accelerate==1.16.0
+huggingface_hub==0.36.2
+sentencepiece==0.2.3
+av==18.1.1
+numpy==1.26.4
+pillow==13.0.0
